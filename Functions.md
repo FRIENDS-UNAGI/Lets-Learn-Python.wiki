@@ -7,3 +7,4 @@
 - str()
 - float()
 - if()
+- elif()
