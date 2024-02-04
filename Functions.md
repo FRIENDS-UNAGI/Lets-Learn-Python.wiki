@@ -1,1 +1,3 @@
 - Functions that we learned
+
+- 
